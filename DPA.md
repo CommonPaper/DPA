@@ -40,7 +40,7 @@
 
         b. Module Three (Processor to Sub-Processor) of the EEA SCCs apply when <span class="keyterms_link">Customer</span> is a Processor and <span class="keyterms_link">Provider</span> is Processing Customer Personal Data on behalf of <span class="keyterms_link">Customer</span> as a Subprocessor.
 
-        c. For each module, the following applies (when applicable):    
+        c. For each module, the following applies (when applicable):
 
             i. The optional docking clause in Clause 7 does not apply;
 
