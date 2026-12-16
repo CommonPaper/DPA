@@ -28,7 +28,7 @@
 
         d. <span class="keyterms_link">Provider</span> remains fully liable for all obligations subcontracted to its Subprocessors, including the acts and omissions of its Subprocessors in Processing Customer Personal Data. <span class="keyterms_link">Provider</span> will notify Customer of any failure by its Subprocessors to fulfill a material obligation about Customer Personal Data under the agreement between <span class="keyterms_link">Provider</span> and the Subprocessor.
 
-    7. <span class="header_3">Personnel Confidentiality.</span> <span class="keyterms_link">Provider</span> will ensure that its personnel and any other persons authorized to Process Customer Personal Data are bound by written confidentiality obligations or are under an appropriate statutory obligation of confidentiality.
+    7. <span class="header_3">Personnel Confidentiality.</span>  <span class="keyterms_link">Provider</span> will ensure that its personnel and any other persons authorized to Process Customer Personal Data are bound by written confidentiality obligations or are under an appropriate statutory obligation of confidentiality.
 
 3. <span class="header_2">Restricted Transfers</span>
 
